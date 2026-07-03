@@ -1,0 +1,6 @@
+{
+  "include": ["src", "tests"],
+  "exclude": [".venv", ".pdm-build", "dist", ".pytest_cache", ".ruff_cache"],
+  "typeCheckingMode": "strict",
+  "reportPrivateUsage": "error"
+}

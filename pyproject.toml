@@ -1,0 +1,32 @@
+[project]
+name = "cliguards"
+version = "0.1.0"
+description = "CLI value guards for argparse and Typer."
+authors = [
+    {name = "FuqingZh", email = "103730099+FuqingZh@users.noreply.github.com"},
+]
+dependencies = []
+requires-python = ">=3.10"
+readme = "README.md"
+license = {text = "MIT"}
+
+[project.optional-dependencies]
+typer = ["typer>=0.26.8"]
+
+[build-system]
+requires = ["pdm-backend"]
+build-backend = "pdm.backend"
+
+
+[tool.pdm]
+distribution = true
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.20",
+    "pyright>=1.1.411",
+    "pytest>=9.1.1",
+    "ty>=0.0.56",
+    "typer>=0.26.8",
+    "build>=1.5.0",
+]
